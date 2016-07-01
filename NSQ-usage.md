@@ -26,8 +26,18 @@
 #### Get messages in the queue for a given topic
 - Check which NSQD this topic belongs to:
   - Request `curl http://127.0.0.1:4161/lookup?topic=test`
-  - Response `{"status_code":200,"status_txt":"OK","data":{"channels":[],"producers":[{"remote_address":"[::1]:45061","hostname":"dev-nsq-1.sbuxcf.dev","broadcast_address":"dev-nsq-1.sbuxcf.dev","tcp_port":4150,"http_port":4151,"version":"0.3.8"}]}}`
-- Request ``
+  - Response `{"status_code":200,"status_txt":"OK","data":{"channels":[],"producers":[{"remote_address":"[::1]:45061","hostname":"dev-nsq-1","broadcast_address":"dev-nsq-1","tcp_port":4150,"http_port":4151,"version":"0.3.8"}]}}`
+- Check how many messages in the queue in this NSQD for the given topic:
+  - Request `curl http://127.0.0.1:4151/stats?topic=test`
+  - Response
+```nsqd v0.3.8 (built w/go1.6.2)
+start_time 2016-06-23T18:27:21+08:00
+uptime 190h25m19.743428436s
+
+Health: OK
+
+   [test           ] depth: 2     be-depth: 0     msgs: 2        e2e%:
+```
 
 ### For more information about NSQD, please goes to page:
 http://nsq.io/components/nsqd.html
