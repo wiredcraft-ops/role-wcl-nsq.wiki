@@ -22,9 +22,9 @@
 #### Get the list of all known NSQD
 - Request `curl http://127.0.0.1:4161/nodes`
 - Response
-    ```
-    {"status_code":200,"status_txt":"OK","data":{"producers":[{"remote_address":"[::1]:45061","hostname":"dev-nsq-1","broadcast_address":"dev-nsq-1","tcp_port":4150,"http_port":4151,"version":"0.3.8","tombstones":[false],"topics":["test"]},{"remote_address":"172.16.20.14:6287","hostname":"dev-nsq-3","broadcast_address":"dev-nsq-3","tcp_port":4150,"http_port":4151,"version":"0.3.8","tombstones":[],"topics":[]},{"remote_address":"172.16.20.13:61910","hostname":"dev-nsq-2","broadcast_address":"dev-nsq-2","tcp_port":4150,"http_port":4151,"version":"0.3.8","tombstones":[],"topics":[]}]}}
-    ```
+  ```
+  {"status_code":200,"status_txt":"OK","data":{"producers":[{"remote_address":"[::1]:45061","hostname":"dev-nsq-1","broadcast_address":"dev-nsq-1","tcp_port":4150,"http_port":4151,"version":"0.3.8","tombstones":[false],"topics":["test"]},{"remote_address":"172.16.20.14:6287","hostname":"dev-nsq-3","broadcast_address":"dev-nsq-3","tcp_port":4150,"http_port":4151,"version":"0.3.8","tombstones":[],"topics":[]},{"remote_address":"172.16.20.13:61910","hostname":"dev-nsq-2","broadcast_address":"dev-nsq-2","tcp_port":4150,"http_port":4151,"version":"0.3.8","tombstones":[],"topics":[]}]}}
+  ```
 
 
 #### Push message to a given topic
