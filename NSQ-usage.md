@@ -30,14 +30,16 @@
 - Check how many messages in the queue in this NSQD for the given topic:
   - Request `curl http://127.0.0.1:4151/stats?topic=test`
   - Response
-```nsqd v0.3.8 (built w/go1.6.2)
-start_time 2016-06-23T18:27:21+08:00
-uptime 190h25m19.743428436s
+    ```
+    nsqd v0.3.8 (built w/go1.6.2)
+    start_time 2016-06-23T18:27:21+08:00
+    uptime 190h25m19.743428436s
 
-Health: OK
+    Health: OK
 
-   [test           ] depth: 2     be-depth: 0     msgs: 2        e2e%:
-```
+       [test           ] depth: 2     be-depth: 0     msgs: 2        e2e%:
+    ```
+
 
 ### For more information about NSQD, please goes to page:
 http://nsq.io/components/nsqd.html
