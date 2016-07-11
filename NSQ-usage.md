@@ -19,6 +19,14 @@
 - Request `curl http://127.0.0.1:4151/ping`
 - Response `OK`
 
+#### Get NSQD Info
+- Request `curl "http://127.0.0.1:4151/info"`
+- Response `{"status_code":200,"status_txt":"OK","data":{"version":"0.3.8","broadcast_address":"dev-nsq-1","hostname":"dev-nsq-1","http_port":4151,"tcp_port":4150,"start_time":1466677641}}`
+
+#### Get NSQLookupd Info
+- Request `curl "http://127.0.0.1:4161/info"`
+- Response `{"status_code":200,"status_txt":"OK","data":{"version":"0.3.8"}}`
+
 #### Get the list of all known NSQD
 - Request `curl http://127.0.0.1:4161/nodes`
 - Response
