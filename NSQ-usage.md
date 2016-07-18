@@ -49,7 +49,7 @@
   - Request `curl http://127.0.0.1:4161/lookup?topic=test`
   - Response `{"status_code":200,"status_txt":"OK","data":{"channels":[],"producers":[{"remote_address":"[::1]:45061","hostname":"dev-nsq-1","broadcast_address":"dev-nsq-1","tcp_port":4150,"http_port":4151,"version":"0.3.8"}]}}`
 - Check how many messages in the queue in this NSQD for the given topic:
-  - Request `curl http://127.0.0.1:4151/stats?topic=test&topic=test`
+  - Request `curl http://127.0.0.1:4151/stats?topic=test`
   - Response
     ```
     nsqd v0.3.8 (built w/go1.6.2)
